@@ -1,0 +1,224 @@
+{
+  "manifest_path": "D:\\PVLDB_2027\\EvidenceStream\\data\\hls_l30_slices_20261118_033833_832361\\data_manifest.json",
+  "status": "ACQUIRED",
+  "schema": "SEMANTICS_V1",
+  "slice_selection_protocol": "data/SLICE_SELECTION_V1.json",
+  "item_id": "HLS.L30.T15TWE.2024179T165305.v2.0",
+  "product": "HLSL30.002",
+  "doi": "10.5067/HLS/HLSL30.002",
+  "acquired_utc": "2026-11-18 (slices re-extracted from frozen originals)",
+  "observation_time": "2024-06-27T16:53:05.766320Z",
+  "license_source_field": {
+    "stac_collection_license_verbatim": "proprietary",
+    "stac_license_link": "https://lpdaac.usgs.gov/data/data-citation-and-policies/",
+    "item_license": null,
+    "note": "The STAC collection license field literally says \"proprietary\" and links the LP DAAC Data Citation and Policies page. This is recorded verbatim as a source field; the researcher judgment below is kept separate and is not a replacement for it."
+  },
+  "license_researcher_judgment": "Per the USGS EROS data use policy (frozen copy: license_usgs.pdf in the prior acquisition directory; public page https://www.usgs.gov/centers/eros/science/usgs-eros-archive-data-use-and-citation), NASA HLS data distributed through LP DAAC may be used and cited unless expressly restricted; no additional restriction was identified for this product. No CC license is asserted, and the source \"proprietary\" field is not overridden. A web request to the policy page returned HTTP 405 during the prior acquisition, so the frozen PDF is the primary evidence.",
+  "license_url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-data-use-and-citation",
+  "acknowledgement": "Data distributed by NASA LP DAAC at USGS EROS; original acquisition via Microsoft Planetary Computer; slices re-extracted locally from hash-verified frozen originals.",
+  "qa_policy": "Fmask != 255 AND (Fmask & 30) == 0 AND (Fmask & 192) != 192; bits 1..4 = cloud, adjacent-to-cloud, cloud shadow, snow/ice (excluded); water bit 5 allowed; bits 6-7 AOT level, both set (high) excluded; byte 255 = Fmask nodata excluded; QA byte 0 is a valid accepted value, not missing.",
+  "qa_bit_evidence": "Frozen HLS product page (hls_products.html): QA layer is an 8-bit bit-packed Fmask integer; bits 6-7 form the AOT level unit; QA bits are not mutually exclusive. The per-bit name table (Table 4) is embedded as an image in that page; the frozen acceptance mask (bits 1-4 zero, AOT not high) is consistent with the HLS v2.0 layout and is independently re-verified bit-arithmetic-wise by scripts/verify_data.py.",
+  "value_semantics": "Exact B04 stored integer DN sum; scale 0.0001, no physical interpretation of spatial sum claimed.",
+  "revisions": "No real revisions acquired or claimed. All ordering/lateness/retraction/correction/move/QA-flip events in experiments are synthetic (real spatial/QA substrate + synthetic revisions).",
+  "prior_manifest_preserved": "D:\\PVLDB_2027\\EvidenceStream\\data\\hls_l30_20261118_032407_253515\\data_manifest.json",
+  "prior_manifest_correction": "The prior manifest's license_interpretation called the STAC \"proprietary\" field a \"link placeholder\", which overstates the evidence. This manifest separates the verbatim source field, the official policy links, and researcher judgment instead.",
+  "source_files": {
+    "B04": {
+      "sha256": "data/hls_l30_20261118_032407_253515/B04.source.tif",
+      "path": "D:\\PVLDB_2027\\EvidenceStream\\data\\hls_l30_20261118_032407_253515\\B04.source.tif"
+    },
+    "Fmask": {
+      "sha256": "data/hls_l30_20261118_032407_253515/Fmask.source.tif",
+      "path": "D:\\PVLDB_2027\\EvidenceStream\\data\\hls_l30_20261118_032407_253515\\Fmask.source.tif"
+    }
+  },
+  "windows": [
+    {
+      "patch": 0,
+      "row": 512,
+      "col": 512,
+      "height": 32,
+      "width": 32,
+      "crs": "EPSG:32615",
+      "category": "C1_qa_excluded",
+      "red_nodata": -9999.0,
+      "qa_nodata": 255.0
+    },
+    {
+      "patch": 1,
+      "row": 1536,
+      "col": 1024,
+      "height": 32,
+      "width": 32,
+      "crs": "EPSG:32615",
+      "category": "C1_qa_excluded",
+      "red_nodata": -9999.0,
+      "qa_nodata": 255.0
+    },
+    {
+      "patch": 2,
+      "row": 0,
+      "col": 0,
+      "height": 32,
+      "width": 32,
+      "crs": "EPSG:32615",
+      "category": "C2_high_accept",
+      "red_nodata": -9999.0,
+      "qa_nodata": 255.0
+    },
+    {
+      "patch": 3,
+      "row": 0,
+      "col": 32,
+      "height": 32,
+      "width": 32,
+      "crs": "EPSG:32615",
+      "category": "C3_mixed",
+      "red_nodata": -9999.0,
+      "qa_nodata": 255.0
+    },
+    {
+      "patch": 4,
+      "row": 0,
+      "col": 2333,
+      "height": 32,
+      "width": 32,
+      "crs": "EPSG:32615",
+      "category": "C4_nodata_edge",
+      "red_nodata": -9999.0,
+      "qa_nodata": 255.0
+    }
+  ],
+  "rows": 5120,
+  "summary": {
+    "0": {
+      "pixels": 1024,
+      "present": 1024,
+      "accepted": 0,
+      "category": "C1_qa_excluded",
+      "row": 512,
+      "col": 512
+    },
+    "1": {
+      "pixels": 1024,
+      "present": 1024,
+      "accepted": 0,
+      "category": "C1_qa_excluded",
+      "row": 1536,
+      "col": 1024
+    },
+    "2": {
+      "pixels": 1024,
+      "present": 1024,
+      "accepted": 992,
+      "category": "C2_high_accept",
+      "row": 0,
+      "col": 0
+    },
+    "3": {
+      "pixels": 1024,
+      "present": 1024,
+      "accepted": 430,
+      "category": "C3_mixed",
+      "row": 0,
+      "col": 32
+    },
+    "4": {
+      "pixels": 1024,
+      "present": 312,
+      "accepted": 141,
+      "category": "C4_nodata_edge",
+      "row": 0,
+      "col": 2333
+    }
+  },
+  "versions": {
+    "python": "3.13.15",
+    "rasterio": "1.5.2",
+    "numpy": "2.5.5",
+    "gdal": "3.12.2"
+  },
+  "files": {
+    "patch0_B04.tif": {
+      "bytes": 2425,
+      "sha256": "243c25af4e0b5261393eecfb69efeca26180b55e7991029cc67f23140002daf3"
+    },
+    "patch0_Fmask.tif": {
+      "bytes": 758,
+      "sha256": "5b1ccbb9b787cc93f00d43234d23a03762a86d9dff41c6ae9915f49c82caa498"
+    },
+    "patch1_B04.tif": {
+      "bytes": 2378,
+      "sha256": "829f115e68d15365c207fae50324eefcfe28b679967d7e9672cc7a3d89960e15"
+    },
+    "patch1_Fmask.tif": {
+      "bytes": 685,
+      "sha256": "f0e96273330ce0e0578ebed04512b257b13a8f320184d046c4b81947fe2b2a6a"
+    },
+    "patch2_B04.tif": {
+      "bytes": 2387,
+      "sha256": "0964b4fc7f06f3ec2f1fcd5e72c6b57b319977add070b6369c50d31762e0a277"
+    },
+    "patch2_Fmask.tif": {
+      "bytes": 598,
+      "sha256": "439134c6680b0035657f77b10ff98859a2ba0c000a484c1ec77ec825fc290a08"
+    },
+    "patch3_B04.tif": {
+      "bytes": 2406,
+      "sha256": "76da05f0850d3dc364d6532fc6a7277f7c074825e60629d88059314babf36a63"
+    },
+    "patch3_Fmask.tif": {
+      "bytes": 658,
+      "sha256": "d3ba455f075792f7d703ff4e610bce4c31a164e6f0494c885073f223b870bb34"
+    },
+    "patch4_B04.tif": {
+      "bytes": 1269,
+      "sha256": "05f7846761a198f29c4b0caed76e2df552dac3088b7d2c68f0b3afe5951db803"
+    },
+    "patch4_Fmask.tif": {
+      "bytes": 587,
+      "sha256": "53422ebbad25b9a7d88cbe702a1f4c9a1cac8eb5aee62513b777d30367a33887"
+    },
+    "pixels.csv": {
+      "bytes": 147125,
+      "sha256": "3db58b2c72312d29947c6c7775689c06a95142731c428dd7326fbdb4b647bf76"
+    }
+  },
+  "scan_log": [
+    {
+      "category": "C2_high_accept",
+      "result": "FOUND",
+      "window": {
+        "row": 0,
+        "col": 0,
+        "present_ratio": 1.0,
+        "accepted_ratio": 1.0
+      }
+    },
+    {
+      "category": "C3_mixed",
+      "result": "FOUND",
+      "window": {
+        "row": 0,
+        "col": 32,
+        "present_ratio": 1.0,
+        "accepted_ratio": 0.71484375
+      }
+    },
+    {
+      "category": "C4_nodata_edge",
+      "result": "FOUND",
+      "window": {
+        "row": 0,
+        "col": 2333,
+        "present_ratio": 0.734375,
+        "accepted_ratio": 0.06640625
+      }
+    }
+  ],
+  "command": [
+    "C:\\Users\\Administrator\\.local\\python313\\python.exe",
+    "D:\\PVLDB_2027\\EvidenceStream\\scripts\\select_slices.py"
+  ]
+}

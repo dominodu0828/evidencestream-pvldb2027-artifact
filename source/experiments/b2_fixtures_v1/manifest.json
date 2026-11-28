@@ -1,0 +1,45 @@
+{
+  "protocol": "B2_MINIMAL_ACCEPTANCE_FIXTURES_V1",
+  "created_utc": "2026-11-20",
+  "source": "05_V2复核与B2合同补充_20261120.md §3.1",
+  "runner": "tests/verify_b2_fixtures.py (--adapter for B2; --harness for existing methods)",
+  "b2_status": "NOT_RUN",
+  "fixtures": {
+    "F1_last_entity_retract": {
+      "bytes": 4163,
+      "sha256": "e6492634e04f8da231b2c280e0c0bd6baa4c77282b3cd419bb3b344d64672474",
+      "events": 5,
+      "hand_assertions": "all-query tuples, per-step action, accepted-log count asserted against B0 oracle encoding"
+    },
+    "F2_true_late_old_version": {
+      "bytes": 3066,
+      "sha256": "fc22a5596b8f8e57834884c2e0887556462b7389b0b06b79d7d2c68801d19284",
+      "events": 3,
+      "hand_assertions": "all-query tuples, per-step action, accepted-log count asserted against B0 oracle encoding"
+    },
+    "F3_tombstone_no_resurrection": {
+      "bytes": 3060,
+      "sha256": "331a0e683a52e7979c55c287ac5b9072880f9855241c304f1dfe90217efbc124",
+      "events": 3,
+      "hand_assertions": "all-query tuples, per-step action, accepted-log count asserted against B0 oracle encoding"
+    },
+    "F4_move_to_accepted_position": {
+      "bytes": 4836,
+      "sha256": "3c6edc54a9149503075f99352b541bc455cacaf4f4536b1dffa16c2de69e903a",
+      "events": 4,
+      "hand_assertions": "all-query tuples, per-step action, accepted-log count asserted against B0 oracle encoding"
+    },
+    "F5_move_to_unaccepted_position": {
+      "bytes": 4825,
+      "sha256": "42f2f9588f34ff84a2ef4d3703f4a356573c4e76e65635023d8c53e58b2577e1",
+      "events": 4,
+      "hand_assertions": "all-query tuples, per-step action, accepted-log count asserted against B0 oracle encoding"
+    },
+    "F6_occupied_version_conflict_and_replay": {
+      "bytes": 3648,
+      "sha256": "0de93549aa095b7cb152f6053dece5bcd373a41c2fd324dde21bba3fc9b584a9",
+      "events": 4,
+      "hand_assertions": "all-query tuples, per-step action, accepted-log count asserted against B0 oracle encoding"
+    }
+  }
+}

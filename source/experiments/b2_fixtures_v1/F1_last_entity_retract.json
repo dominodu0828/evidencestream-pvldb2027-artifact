@@ -1,0 +1,226 @@
+{
+  "fixture_id": "F1_last_entity_retract",
+  "schema": "SEMANTICS_V1",
+  "reset": true,
+  "purpose": "Last effective entity retract drops coverage; retract of one entity must not remove the other entity at the same cell.",
+  "source": "05_V2复核与B2合同补充_20261120.md §3.1 (hand-specified expectations transcribed verbatim)",
+  "universe": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "queries": {
+    "all": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "empty": []
+  },
+  "events": [
+    {
+      "event_id": "ca1",
+      "kind": "claim",
+      "entity_id": "0:0",
+      "version": 1,
+      "op": "set",
+      "cell": 0,
+      "bucket": 0,
+      "covered": 1
+    },
+    {
+      "event_id": "A1",
+      "kind": "obs",
+      "entity_id": "A",
+      "version": 1,
+      "op": "upsert",
+      "cell": 0,
+      "bucket": 0,
+      "value": 0
+    },
+    {
+      "event_id": "C1",
+      "kind": "obs",
+      "entity_id": "C",
+      "version": 1,
+      "op": "upsert",
+      "cell": 0,
+      "bucket": 0,
+      "value": 5
+    },
+    {
+      "event_id": "A2",
+      "kind": "obs",
+      "entity_id": "A",
+      "version": 2,
+      "op": "retract",
+      "cell": 0,
+      "bucket": 0,
+      "value": 0
+    },
+    {
+      "event_id": "C2",
+      "kind": "obs",
+      "entity_id": "C",
+      "version": 2,
+      "op": "retract",
+      "cell": 0,
+      "bucket": 0,
+      "value": 0
+    }
+  ],
+  "expected": [
+    {
+      "step": 0,
+      "action": "initial",
+      "event_id": null,
+      "outputs": {
+        "all": [
+          0,
+          0,
+          0,
+          3,
+          0.0
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 0
+    },
+    {
+      "step": 1,
+      "action": "accepted",
+      "event_id": "ca1",
+      "outputs": {
+        "all": [
+          0,
+          0,
+          0,
+          3,
+          0.0
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 1
+    },
+    {
+      "step": 2,
+      "action": "accepted",
+      "event_id": "A1",
+      "outputs": {
+        "all": [
+          1,
+          0,
+          1,
+          3,
+          0.3333333333333333
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 2
+    },
+    {
+      "step": 3,
+      "action": "accepted",
+      "event_id": "C1",
+      "outputs": {
+        "all": [
+          2,
+          5,
+          1,
+          3,
+          0.3333333333333333
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 3
+    },
+    {
+      "step": 4,
+      "action": "accepted",
+      "event_id": "A2",
+      "outputs": {
+        "all": [
+          1,
+          5,
+          1,
+          3,
+          0.3333333333333333
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 4
+    },
+    {
+      "step": 5,
+      "action": "accepted",
+      "event_id": "C2",
+      "outputs": {
+        "all": [
+          0,
+          0,
+          0,
+          3,
+          0.0
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 5
+    }
+  ],
+  "expectation_encoding": "five-tuple arrays [n,s,covered,expected,ratio]; ratio is the exact double produced by the contract oracle (c/d or null); no string fractions",
+  "notes": "Per-step read happens only after the event is fully applied; relocation must be atomic (no intermediate snapshot observable). rejected/replay steps leave accepted_log_count unchanged."
+}

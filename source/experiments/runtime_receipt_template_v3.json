@@ -1,0 +1,33 @@
+{
+  "schema": "EVIDENCESTREAM_RUNTIME_RECEIPT_V3",
+  "status": "NOT_BOUND",
+  "actual_environment_status": "UNVERIFIED",
+  "execution_target": "linux-x86_64",
+  "python_version": null,
+  "python_implementation": null,
+  "os_release_sha256": null,
+  "kernel_release": null,
+  "sqlite_version": null,
+  "sqlite_compile_options_sha256": null,
+  "dependency_lock_path": "requirements-v3-linux-x86_64.lock",
+  "dependency_lock_sha256": null,
+  "installed_distribution_versions": {},
+  "feldera": {
+    "platform_version": "0.388.0+7f8e9ee121c4dcb718f857a501d26170faea4f2e",
+    "image_digest": null,
+    "binary_sha256": null,
+    "program_sql_sha256": null,
+    "profile": "optimized",
+    "dataflow_workers": 1,
+    "manager_http_workers": 4,
+    "fault_tolerance": "none"
+  },
+  "resource_limits": {
+    "cpu_quota_cores": null,
+    "memory_limit_bytes": null,
+    "cgroup_version": null,
+    "disk_free_bytes_at_start": null
+  },
+  "verified_at_utc": null,
+  "note": "Template only. A runtime receipt must be generated on the fixed execution host and hash-bound before any benchmark phase."
+}

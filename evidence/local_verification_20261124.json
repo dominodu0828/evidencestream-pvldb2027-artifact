@@ -1,0 +1,19 @@
+{
+  "package_integrity": "PASSED",
+  "files_hashed": 1139,
+  "evidence_audit": "PASSED",
+  "coverage_checks": 33060,
+  "coverage_recovery_checks": 52,
+  "formal_jobs": 312,
+  "scheduled_outputs": 169248,
+  "formal_recovery_outputs": 312,
+  "measured_jobs": 260,
+  "table_statistics": 156,
+  "raw_archive": {
+    "status": "HASH_AND_ALL_MEMBER_READS_PASSED",
+    "regular_members": 3003,
+    "database_rows_locally_audited": false
+  },
+  "experiment_reproduction": "NOT_RUN",
+  "gate": "HOLD_FOR_B2_OR_EVIDENCE"
+}

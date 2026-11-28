@@ -1,0 +1,21 @@
+{
+  "planner_sha256": "1d8f3b96a92915cffc15b459a028d40878476896c199aede681cbca74ffaa0c2",
+  "files": {
+    "jobs_plan.csv": {
+      "bytes": 98566,
+      "sha256": "9c7f5a1a4f3b6ff7521cdc820e8d2368a0a1ee6f28e055a1b58def908eab6e7f"
+    },
+    "plan.json": {
+      "bytes": 17991,
+      "sha256": "2bc8ed2f15760fcb8e81043ed8a286e89674a01c732137ead00d1ef4ad9d333f"
+    },
+    "plan_validation.json": {
+      "bytes": 386,
+      "sha256": "c7b4c29bac4726dad7540749a531d4f3083a654118ed5af53f888c68f710b62a"
+    },
+    "README.md": {
+      "bytes": 621,
+      "sha256": "9a8ca88cdde7deffdaf16b53adf780c9acb3347fb930c29eaf34f28a14502f3e"
+    }
+  }
+}

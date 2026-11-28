@@ -1,0 +1,14 @@
+{
+  "status": "PLAN_VALIDATED_NOT_EXECUTED",
+  "unique_conditions": 25,
+  "formal_jobs": 600,
+  "warmup_jobs": 100,
+  "measured_jobs": 500,
+  "smoke_jobs": 24,
+  "scale_pilot_jobs": 44,
+  "scale_conditions_not_generated": 11,
+  "cost_alignment_formal_jobs": 336,
+  "scale_formal_jobs_upper_bound": 264,
+  "new_benchmarks_started": 0,
+  "gate": "HOLD_FOR_B2_OR_EVIDENCE"
+}

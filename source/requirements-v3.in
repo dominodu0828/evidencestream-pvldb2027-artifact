@@ -1,0 +1,3 @@
+# Direct imports required by the V3 harness. Standard-library dependencies
+# (sqlite3, urllib, http.server, argparse, unittest) are provided by CPython.
+psutil==7.2.2

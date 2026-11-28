@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "phase": "scale_pilot",
+  "jobs": 44,
+  "groups": 44,
+  "raw_rows": 2770944,
+  "complete_planned_phase": true,
+  "planned_jobs": 44,
+  "missing_job_ids": [],
+  "unsealed_job_ids": [],
+  "independent_outputs": 1452,
+  "latency_quantile_checks": 264,
+  "batch_boundary_checks": 1408,
+  "b2_common_token_checks": 704,
+  "phase_receipt_sha256": "476ad93b0e34221080d5ee25ed83ccde417187b618ecda62bdb791e742857fd3",
+  "execution_binding_sha256": "6eedaa1a1801f1f339a8158239c3d8f872b2302501189086ee11cc57bddcec1c",
+  "reference_sha256": "7c95deb709e4dd7fbbf0f7ccf22a1159cf7912a342faccaee443182326cb1023",
+  "script_sha256": "cbd837300311fab62caf0e49afa1ae51979bf45bd5f4d9c7ece73d9fd6a7af8d",
+  "research_gate": "HOLD",
+  "warmups_retained_in_all_jobs_csv": true
+}

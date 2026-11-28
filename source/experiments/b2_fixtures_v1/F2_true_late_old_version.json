@@ -1,0 +1,162 @@
+{
+  "fixture_id": "F2_true_late_old_version",
+  "schema": "SEMANTICS_V1",
+  "reset": true,
+  "purpose": "A previously unused version below the current maximum is genuinely accepted, logged, and changes no output.",
+  "source": "05_V2复核与B2合同补充_20261120.md §3.1 (hand-specified expectations transcribed verbatim)",
+  "universe": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "queries": {
+    "all": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "empty": []
+  },
+  "events": [
+    {
+      "event_id": "ca1",
+      "kind": "claim",
+      "entity_id": "0:0",
+      "version": 1,
+      "op": "set",
+      "cell": 0,
+      "bucket": 0,
+      "covered": 1
+    },
+    {
+      "event_id": "X3",
+      "kind": "obs",
+      "entity_id": "X",
+      "version": 3,
+      "op": "upsert",
+      "cell": 0,
+      "bucket": 0,
+      "value": 9
+    },
+    {
+      "event_id": "Xlate",
+      "kind": "obs",
+      "entity_id": "X",
+      "version": 2,
+      "op": "upsert",
+      "cell": 0,
+      "bucket": 0,
+      "value": 99
+    }
+  ],
+  "expected": [
+    {
+      "step": 0,
+      "action": "initial",
+      "event_id": null,
+      "outputs": {
+        "all": [
+          0,
+          0,
+          0,
+          3,
+          0.0
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 0
+    },
+    {
+      "step": 1,
+      "action": "accepted",
+      "event_id": "ca1",
+      "outputs": {
+        "all": [
+          0,
+          0,
+          0,
+          3,
+          0.0
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 1
+    },
+    {
+      "step": 2,
+      "action": "accepted",
+      "event_id": "X3",
+      "outputs": {
+        "all": [
+          1,
+          9,
+          1,
+          3,
+          0.3333333333333333
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 2
+    },
+    {
+      "step": 3,
+      "action": "accepted",
+      "event_id": "Xlate",
+      "outputs": {
+        "all": [
+          1,
+          9,
+          1,
+          3,
+          0.3333333333333333
+        ],
+        "empty": [
+          0,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "accepted_log_count": 3
+    }
+  ],
+  "expectation_encoding": "five-tuple arrays [n,s,covered,expected,ratio]; ratio is the exact double produced by the contract oracle (c/d or null); no string fractions",
+  "notes": "Per-step read happens only after the event is fully applied; relocation must be atomic (no intermediate snapshot observable). rejected/replay steps leave accepted_log_count unchanged."
+}

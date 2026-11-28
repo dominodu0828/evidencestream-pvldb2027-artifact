@@ -1,0 +1,54 @@
+{
+  "artifact": "classifier_edge_fixtures_v1",
+  "purpose": "Synthetic minimal cases for classifier edge classes that do not occur in the frozen fix1 inputs (tombstone restore, in-query cancellation). Clearly labeled synthetic; used only to verify classification fields, not as benchmark inputs.",
+  "schema": "SEMANTICS_V1",
+  "created": "2026-11-22",
+  "cases": [
+    {
+      "case_id": "tombstone_restore",
+      "universe": [[0, 0], [1, 0]],
+      "queries": {"all": [[0, 0], [1, 0]], "a_only": [[0, 0]], "empty": []},
+      "events": [
+        {"event_id": "c1", "kind": "claim", "entity_id": "0:0", "version": 1, "op": "set", "cell": 0, "bucket": 0, "covered": 1},
+        {"event_id": "x1", "kind": "obs", "entity_id": "X", "version": 1, "op": "upsert", "cell": 0, "bucket": 0, "value": 9},
+        {"event_id": "x2", "kind": "obs", "entity_id": "X", "version": 2, "op": "retract", "cell": 0, "bucket": 0, "value": 0},
+        {"event_id": "x3", "kind": "obs", "entity_id": "X", "version": 3, "op": "upsert", "cell": 0, "bucket": 0, "value": 9}
+      ],
+      "expected": [
+        {"step": 0, "action": "initial", "outputs": {"all": [0, 0, 0, 2, 0.0], "a_only": [0, 0, 0, 1, 0.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 0},
+        {"step": 1, "action": "accepted", "outputs": {"all": [0, 0, 0, 2, 0.0], "a_only": [0, 0, 0, 1, 0.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 1},
+        {"step": 2, "action": "accepted", "outputs": {"all": [1, 9, 1, 2, 0.5], "a_only": [1, 9, 1, 1, 1.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 2},
+        {"step": 3, "action": "accepted", "outputs": {"all": [0, 0, 0, 2, 0.0], "a_only": [0, 0, 0, 1, 0.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 3},
+        {"step": 4, "action": "accepted", "outputs": {"all": [1, 9, 1, 2, 0.5], "a_only": [1, 9, 1, 1, 1.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 4}
+      ],
+      "expected_classification": {
+        "step4": {"version_effective": true, "raw_state_change": true, "position_change": true,
+                   "gated_contribution_change": true, "query_output_change": true,
+                   "note": "restore: old_position=null (tombstone) -> new pair; per field contract option 1 this is a position change"}
+      }
+    },
+    {
+      "case_id": "in_query_cancellation",
+      "universe": [[0, 0], [1, 0]],
+      "queries": {"all": [[0, 0], [1, 0]], "empty": []},
+      "events": [
+        {"event_id": "c1", "kind": "claim", "entity_id": "0:0", "version": 1, "op": "set", "cell": 0, "bucket": 0, "covered": 1},
+        {"event_id": "c2", "kind": "claim", "entity_id": "1:0", "version": 1, "op": "set", "cell": 1, "bucket": 0, "covered": 1},
+        {"event_id": "x1", "kind": "obs", "entity_id": "X", "version": 1, "op": "upsert", "cell": 0, "bucket": 0, "value": 9},
+        {"event_id": "x2", "kind": "obs", "entity_id": "X", "version": 2, "op": "upsert", "cell": 1, "bucket": 0, "value": 9}
+      ],
+      "expected": [
+        {"step": 0, "action": "initial", "outputs": {"all": [0, 0, 0, 2, 0.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 0},
+        {"step": 1, "action": "accepted", "outputs": {"all": [0, 0, 0, 2, 0.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 1},
+        {"step": 2, "action": "accepted", "outputs": {"all": [0, 0, 0, 2, 0.0], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 2},
+        {"step": 3, "action": "accepted", "outputs": {"all": [1, 9, 1, 2, 0.5], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 3},
+        {"step": 4, "action": "accepted", "outputs": {"all": [1, 9, 1, 2, 0.5], "empty": [0, 0, 0, 0, null]}, "accepted_log_count": 4}
+      ],
+      "expected_classification": {
+        "step4": {"version_effective": true, "raw_state_change": true, "position_change": true,
+                   "gated_contribution_change": true, "query_output_change": false,
+                   "note": "in-query cancellation: g(0,0) (1,9,1)->(0,0,0) and g(1,0) (0,0,0)->(1,9,1); the all-query aggregate is unchanged because both cells share the query set and the value is identical"}
+      }
+    }
+  ]
+}
