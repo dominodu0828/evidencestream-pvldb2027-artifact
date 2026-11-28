@@ -1,13 +1,13 @@
 {
   "artifact": "EvidenceStream PVLDB 2027 manuscript v0.9",
-  "created_local": "2026-11-28 Asia/Shanghai",
+  "created_local": "2026-11-29 Asia/Shanghai",
   "manuscript_file": "01_Manuscript_EN_v0.9_revision_20261128.md",
-  "manuscript_sha256": "A9C9252C4396FA2FBD6FC1FC8833A289724DDCC353FD7E7513728444C14C595F",
+  "manuscript_sha256": "11770112CA70E138AD29E7803F5966BD63C7D91ABEFF0BE06ADA28A857C0E048",
   "pdf_file": "01_Manuscript_EN_v0.9_revision_20261128.pdf",
-  "pdf_sha256": "0E3E9D7C829B0F6BB5FAB76443E24AB0117A96E40350AEF1FF8F8EA19D4D3163",
-  "pdf_bytes": 3119121,
+  "pdf_sha256": "5B9AE237A11C3099A4719CD03FA3E7737A9CA42375D77BAE089AA8BBFD56485F",
+  "pdf_bytes": 3119302,
   "pdf_pages": 9,
-  "compilation": "PASS: pdfLaTeX + BibTeX; 9 pages",
+  "compilation": "PASS: pdfLaTeX + BibTeX; 9 pages; Data and Code Availability updated with public repository URL",
   "locked_front_matter": "Title, abstract, and keywords match v0.8 exactly through the end of Keywords, before Section 1.",
   "locked_front_matter_sha256_utf8": "71787B2D3F7010ABC8BE1601B21EFF8750D69A1780E29AC71F35324E1E4B55E6",
   "package_includes": [

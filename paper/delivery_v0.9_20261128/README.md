@@ -10,3 +10,6 @@ To compile the PDF from this folder, run these commands in order:
 4. pdflatex -interaction=nonstopmode -halt-on-error main.tex
 
 The title, abstract, and keywords match v0.8 byte-for-byte. Experimental claims and profile definitions follow the cited local run records; the manuscript does not include raw run databases.
+
+Public supplementary materials: https://github.com/dominodu0828/evidencestream-pvldb2027-artifact
+

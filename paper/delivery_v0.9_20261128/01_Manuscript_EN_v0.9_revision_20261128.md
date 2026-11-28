@@ -346,7 +346,7 @@ We presented EvidenceStream, a coverage-aware incremental maintenance framework 
 
 ## Data and Code Availability
 
-The review package contains the source code, frozen inputs, workload definitions, experimental protocol, and reproduction scripts. Automated checks compare complete outputs with the reference oracle and verify retained run records. A stable public archive and DOI will accompany the publication release.
+The public supplementary repository at https://github.com/dominodu0828/evidencestream-pvldb2027-artifact contains the source code, frozen HLS-derived inputs, workload definitions, experimental protocols, dependency locks, and reproduction scripts. It also includes the frozen correctness-matrix archive, R7C per-job receipts and measurements, and independent audit reports with SHA-256 manifests. The repository README documents the Linux x86-64 and pinned Feldera requirements and the reproduction scope. A DOI-backed archival snapshot will accompany the publication release.
 
 ## References
 
@@ -373,3 +373,4 @@ The review package contains the source code, frozen inputs, workload definitions
 ## Appendix A. Reproduction artifact structure
 
 The review package is organized into `src/`, `data/`, `experiments/`, `tests/`, and `raw_archives/`, with `README_Reproduction.md` at the package root. The guide gives the runtime and resource requirements and the commands for correctness, cost-alignment, and scale experiments. Reproduction creates new run directories while retaining supplied evidence records.
+

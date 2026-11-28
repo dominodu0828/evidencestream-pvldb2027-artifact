@@ -111,13 +111,13 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9_revision_20261128.md",
-    "bytes": 44763,
-    "sha256": "a9c9252c4396fa2fbd6fc1fc8833a289724ddcc353fd7e7513728444c14c595f"
+    "bytes": 45038,
+    "sha256": "11770112ca70e138ad29e7803f5966bd63c7d91abeff0be06ada28a857c0e048"
   },
   {
     "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9_revision_20261128.pdf",
-    "bytes": 3119121,
-    "sha256": "0e3e9d7c829b0f6bb5fab76443e24ab0117a96e40350aef1ff8f8ea19d4d3163"
+    "bytes": 3119302,
+    "sha256": "5b9ae237a11c3099a4719cd03fa3e7737a9ca42375d77bae089aa8bbfd56485f"
   },
   {
     "path": "paper/delivery_v0.9_20261128/ACM-Reference-Format.bst",
@@ -156,8 +156,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/main.tex",
-    "bytes": 44233,
-    "sha256": "48fc524dbf7d3bb2eedefe2ad30cbd3aaca7cedc212e9ae91e2eb98047ae41a5"
+    "bytes": 44506,
+    "sha256": "43c764be7758a479f600fb6b4900b6eabb82b8c769c1e53980e6b5af8a243d69"
   },
   {
     "path": "paper/delivery_v0.9_20261128/pvldb.sty",
@@ -166,8 +166,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/README.md",
-    "bytes": 831,
-    "sha256": "f82d6602a6bf6174a3db97e11364172a123889ce74882a4db185a642ab7739bf"
+    "bytes": 934,
+    "sha256": "4ec3f7ecb050a6ec11ad6af2cc6c6d07203d9278bf948f473c9db87f729ffc9e"
   },
   {
     "path": "paper/delivery_v0.9_20261128/references.bib",
@@ -176,8 +176,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/revision_audit.json",
-    "bytes": 1097,
-    "sha256": "12656ed68cbbdef160412166a9bebf4e5263c93b62c1001af8435c7cefea2e7d"
+    "bytes": 1160,
+    "sha256": "21e56914cd697d1291a72f03c36063fdeb9f100fdf246a75161a7bdfcb141c42"
   },
   {
     "path": "paper/delivery_v0.9_20261128/textcase.sty",
