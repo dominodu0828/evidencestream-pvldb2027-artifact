@@ -1,0 +1,36 @@
+name: Build EvidenceStream manuscript PDF
+
+on:
+  push:
+    paths:
+      - 'paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9_revision_20261128.md'
+      - 'paper/delivery_v0.9_20261128/main.tex'
+      - 'paper/delivery_v0.9_20261128/references.bib'
+      - '.github/workflows/build-manuscript-pdf.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Compile with LaTeX
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: main.tex
+          working_directory: paper/delivery_v0.9_20261128
+          compiler: latexmk
+          args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
+      - name: Name updated PDF
+        run: cp paper/delivery_v0.9_20261128/main.pdf paper/delivery_v0.9_20261128/EvidenceStream_PVLDB2027_v0.9.1_reference_update_20261129.pdf
+      - name: Save PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: EvidenceStream-PVLDB2027-reference-update-20261129
+          path: paper/delivery_v0.9_20261128/EvidenceStream_PVLDB2027_v0.9.1_reference_update_20261129.pdf
+          if-no-files-found: error
+          retention-days: 7
+
