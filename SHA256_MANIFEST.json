@@ -6,8 +6,8 @@
   },
   {
     "path": ".github/workflows/build-manuscript-pdf.yml",
-    "bytes": 1193,
-    "sha256": "fae105d2db9857f5248911a2b842dfdc2cf1c5d2e31a7926e95cec5ab4ed9444"
+    "bytes": 1232,
+    "sha256": "d97b8d3aa9528fd436c0549667d9c68dac0e8e04d0820c4c4a380ca4e4dee54a"
   },
   {
     "path": ".gitignore",
