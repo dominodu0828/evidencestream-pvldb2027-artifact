@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-29",
+  "tool": "humanizer v4.0",
+  "source": "01_Manuscript_EN_v0.9.2_humanized_20261129.md",
+  "scope": "Prose edits in Sections 1-6; title, abstract, keywords, tables, equations, algorithms, citations, references, and data-availability statement preserved.",
+  "verified": {
+    "title_unchanged": true,
+    "keywords_unchanged": true,
+    "sections_reviewed": 31,
+    "abstract_unchanged": true,
+    "references_unchanged": true
+  },
+  "summary": "Reworked formulaic transitions, repeated framing, emphatic wording, and several long sentences for direct academic prose. Technical definitions, reported values, and claim boundaries were preserved."
+}
