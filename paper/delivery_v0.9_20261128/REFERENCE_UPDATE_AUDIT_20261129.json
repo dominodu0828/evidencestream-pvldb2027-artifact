@@ -1,0 +1,18 @@
+{
+  "artifact": "EvidenceStream manuscript reference update",
+  "date_local": "2026-11-29 Asia/Shanghai",
+  "source_status": "UPDATED",
+  "pdf_status": "PREVIOUS_BUILD_NOT_RECOMPILED",
+  "reason": "No pdflatex, bibtex, Tectonic, or TeX Live executable available in the current Windows environment.",
+  "manuscript_sha256": "A9B9552A7AEAF8FE7A7E50A09EE10DE9F513CAC46704DD8564286CDB472D1E34",
+  "tex_sha256": "C2FA8C7BDB056D513C0EDF086332666F023F1726CB2594D17429C88BA196EB0F",
+  "bib_sha256": "EF8216966787964742D0A2A708740ECFFEC5D49431647220E4E75AEAA894AC75",
+  "previous_pdf_sha256": "5B9AE237A11C3099A4719CD03FA3E7737A9CA42375D77BAE089AA8BBFD56485F",
+  "previous_pdf_bytes": 3119302,
+  "locked_front_matter_matches_previous_source": true,
+  "bibliography_entries": 18,
+  "cited_keys": 18,
+  "missing_bib_keys": [],
+  "uncited_bib_keys": []
+}
+
