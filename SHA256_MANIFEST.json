@@ -6,8 +6,8 @@
   },
   {
     "path": ".github/workflows/build-manuscript-pdf.yml",
-    "bytes": 1232,
-    "sha256": "d97b8d3aa9528fd436c0549667d9c68dac0e8e04d0820c4c4a380ca4e4dee54a"
+    "bytes": 1165,
+    "sha256": "7d6adfc3936bac6fe5859bfda74c0720d4b16fae47d61097af7e3caa0cb2fb38"
   },
   {
     "path": ".gitignore",
@@ -130,6 +130,11 @@
     "sha256": "dc2856089906f90506b729a6f0770fb3a446ca4c794ed53be7de0e8e8d96c4ab"
   },
   {
+    "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9.3_review_20261130.md",
+    "bytes": 43434,
+    "sha256": "f789008a4d415aa0542dc09c747487d061fa6fd364f036a619688da22babad2e"
+  },
+  {
     "path": "paper/delivery_v0.9_20261128/ACM-Reference-Format.bst",
     "bytes": 84856,
     "sha256": "0590db3b8d255a3af91982ab710f3ace5fcaa52434020c9af8a4f141b00b68f3"
@@ -170,9 +175,14 @@
     "sha256": "21c00b4f416f0d3b890a864af2bf264d86616ab6ad70db4e2f103e8fa1d160f0"
   },
   {
+    "path": "paper/delivery_v0.9_20261128/HUMANIZER_EDIT_AUDIT_20261130.json",
+    "bytes": 1310,
+    "sha256": "7d6fc23fbebd6683c60ccf6778ca69d8f5c10e0fa479649e6d36c8cc4ef5d37d"
+  },
+  {
     "path": "paper/delivery_v0.9_20261128/main.tex",
-    "bytes": 43443,
-    "sha256": "d99230d9e1a68515d0146998d2681b8b3a434b3b51a193a0ff058be8d6d5b73c"
+    "bytes": 43432,
+    "sha256": "247e68550877911c5cf3e4498a595eb94359375c3adc77a86dd155f0c28dc534"
   },
   {
     "path": "paper/delivery_v0.9_20261128/pvldb.sty",
@@ -181,8 +191,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/README.md",
-    "bytes": 1367,
-    "sha256": "84c45520bc14912e3bc9eb7c40ac1a3c022d0d608d4f3e4599876d146834ae5b"
+    "bytes": 1443,
+    "sha256": "356cbd118404254036172e28b4b07951d920a68feb43fe50ba4078495dd4d37a"
   },
   {
     "path": "paper/delivery_v0.9_20261128/REFERENCE_UPDATE_AUDIT_20261129.json",
@@ -206,8 +216,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2992,
-    "sha256": "fdc6dc8a25009c03b8beb8e37bfb075986923c1b9d9c8ddcf52c6aaa17114e2f"
+    "bytes": 3094,
+    "sha256": "27d7dd2c33c8582b6568294456e634ac4405442d2397be1408681021641db8ea"
   },
   {
     "path": "source/B2_ADAPTER_CONTRACT.md",
