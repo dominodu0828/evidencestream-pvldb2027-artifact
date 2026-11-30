@@ -13,3 +13,5 @@ The title, abstract, and keywords are unchanged from v0.9.2. This revision corre
 
 Public supplementary materials: https://github.com/dominodu0828/evidencestream-pvldb2027-artifact
 Reference update (2026-11-29): the manuscript uses corrected NEXMark titles and a consolidated HLS citation. The body received a humanizer edit on 2026-11-29; the title, abstract, keywords, references, and reported numbers are unchanged. The reference audit is in the manuscript workspace at `08_REFERENCE_AUDIT_20261129.md`.
+
+

@@ -1,13 +1,13 @@
 # EvidenceStream: Coverage-Aware Maintenance of Revisable Spatiotemporal Aggregates
 
-**Hangyu Du**<br>
-dominohydu@hkust-gz.edu.cn<br>
-The Hong Kong University of Science and Technology (Guangzhou)<br>
+**Hangyu Du**  
+dominohydu@hkust-gz.edu.cn  
+The Hong Kong University of Science and Technology (Guangzhou)  
 Guangzhou, China
 
-**Si Qiao**<br>
-siqiao@hkust-gz.edu.cn<br>
-The Hong Kong University of Science and Technology (Guangzhou)<br>
+**Si Qiao**  
+siqiao@hkust-gz.edu.cn  
+The Hong Kong University of Science and Technology (Guangzhou)  
 Guangzhou, China
 
 **Corresponding author:** Si Qiao (siqiao@hkust-gz.edu.cn).
@@ -374,3 +374,5 @@ The public supplementary repository at \url{https://github.com/dominodu0828/evid
 ## Appendix A. Reproduction artifact structure
 
 The artifact package is organized into `src/`, `data/`, `experiments/`, `tests/`, and `raw_archives/`, with `README_Reproduction.md` at the root. The guide lists runtime and resource requirements and the commands for correctness, cost-alignment, and scale experiments. Each run writes to a new directory and preserves the supplied reference evidence.
+
+
