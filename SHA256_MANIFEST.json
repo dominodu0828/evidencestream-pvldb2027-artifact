@@ -6,8 +6,8 @@
   },
   {
     "path": ".github/workflows/build-manuscript-pdf.yml",
-    "bytes": 1165,
-    "sha256": "7d6adfc3936bac6fe5859bfda74c0720d4b16fae47d61097af7e3caa0cb2fb38"
+    "bytes": 1167,
+    "sha256": "7dd8d9b0368e62e4df8c8706cda3be5c0c812aea0a8fc6cdcac96d72efaae49d"
   },
   {
     "path": ".gitignore",
@@ -131,8 +131,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9.3_review_20261130.md",
-    "bytes": 43434,
-    "sha256": "f789008a4d415aa0542dc09c747487d061fa6fd364f036a619688da22babad2e"
+    "bytes": 43436,
+    "sha256": "4373cfa2bf7759c33796b1fd29ab8e27515b5412966dd0830ca537aadf4fa5b6"
   },
   {
     "path": "paper/delivery_v0.9_20261128/ACM-Reference-Format.bst",
@@ -176,13 +176,13 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/HUMANIZER_EDIT_AUDIT_20261130.json",
-    "bytes": 1310,
-    "sha256": "7d6fc23fbebd6683c60ccf6778ca69d8f5c10e0fa479649e6d36c8cc4ef5d37d"
+    "bytes": 1312,
+    "sha256": "0e0d624725173df8e6fdb7478ce7c87621103a5f1214c132f3d4b1f3c16aad8f"
   },
   {
     "path": "paper/delivery_v0.9_20261128/main.tex",
-    "bytes": 43432,
-    "sha256": "247e68550877911c5cf3e4498a595eb94359375c3adc77a86dd155f0c28dc534"
+    "bytes": 43434,
+    "sha256": "4c25ea5c79c86d2241e25edde16da0ced2d4c6578c6d5e25a571243d8d9b0001"
   },
   {
     "path": "paper/delivery_v0.9_20261128/pvldb.sty",
@@ -191,8 +191,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/README.md",
-    "bytes": 1443,
-    "sha256": "356cbd118404254036172e28b4b07951d920a68feb43fe50ba4078495dd4d37a"
+    "bytes": 1445,
+    "sha256": "810add55f51ff8b7171735b22ff3233c84c5b2b889dcd03d4c6f86e1dfb73bf4"
   },
   {
     "path": "paper/delivery_v0.9_20261128/REFERENCE_UPDATE_AUDIT_20261129.json",
@@ -216,8 +216,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 3094,
-    "sha256": "27d7dd2c33c8582b6568294456e634ac4405442d2397be1408681021641db8ea"
+    "bytes": 3096,
+    "sha256": "2feadcb9adecace9be8e1942cb000db50535475308c8e2bcaaffcd63c2eff091"
   },
   {
     "path": "source/B2_ADAPTER_CONTRACT.md",
