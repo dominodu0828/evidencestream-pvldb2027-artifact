@@ -1,0 +1,20 @@
+{
+  "version": "0.9.3-review",
+  "date": "2026-11-30",
+  "input": "01_Manuscript_EN_v0.9.2_humanized_20261129.md",
+  "output": "01_Manuscript_EN_v0.9.3_review_20261130.md",
+  "title_abstract_keywords_unchanged": true,
+  "changes": [
+    "Reordered Algorithm 1 so validation, replay, and conflicts precede durable commit; obsolete nonconflicting events are logged without derived-state changes.",
+    "Clarified B0 state-size growth (2.18x) separately from the B0/C ratio (2.29x).",
+    "Corrected the Table 8 alignment comparison to identify three B0 leads and one C lead.",
+    "Rounded Table 7 milliseconds to one decimal place.",
+    "Clarified the periodic-fanout suite label, B2 small-workload synchronization cost, and the interpretation of scale results.",
+    "Consolidated workload and operational boundaries in Scope and Limitations; moved pair-level quality semantics into Section 3.3.",
+    "Replaced the broken-line repository URL with a TeX url command and removed the internal R7C label."
+  ],
+  "durability_floor_claim": "Presented as an interpretation consistent with the measurements; commit cost was not separately isolated.",
+  "figure_2_visual_check": "Passed: Ungated spelling, delta and reverse-membership labels are legible and not clipped.",
+  "pdf_build": "Pending GitHub Actions"
+}
+
