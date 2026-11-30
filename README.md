@@ -4,7 +4,7 @@ This repository accompanies the PVLDB 2027 manuscript **EvidenceStream: Coverage
 
 ## Contents
 
-- `paper/`: the v0.9 manuscript, reviewed v0.9.3 source, compiled PDF artifact, TeX source, bibliography, PVLDB class/style files, vector figures, editable PowerPoint figure source, and build instructions. The review manuscript preserves the registered title and abstract.
+- `paper/`: the v0.9 manuscript, [reviewed v0.9.3 source](paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9.3_review_20261130.md), [compiled v0.9.3 review PDF](paper/delivery_v0.9_20261128/EvidenceStream_PVLDB2027_v0.9.3_review_20261130.pdf), TeX source, bibliography, PVLDB class/style files, vector figures, editable PowerPoint figure source, and build instructions. The review manuscript preserves the registered title and abstract.
 - `source/`: browsable extraction of the implementation source, tests, dependency locks, HLS patch inputs, frozen workloads, experiment protocols, and reproduction scripts. The included `SHA256_MANIFEST.json` preserves the original package manifest. `artifacts/EvidenceStream_Reproducibility_Code_and_Inputs_20261126.zip` is the original source/input package, with its original SHA-256 sidecar.
 - `artifacts/evidencestream-optimized-matrix-raw-with-coverage-20261123T162854Z.tar.xz`: the frozen 13-workload correctness matrix with complete-output coverage and run evidence; the independent package audit is documented in `evidence/03_RAW_ARCHIVE_DB_AUDIT_20261124.md`, with a local hash-and-member verification receipt.
 - `artifacts/EvidenceStream_R7C_Run_Receipts_20261126.zip`: R7C cost, scale-pilot, and formal-scale job receipts, including the per-job plans, measurements, seals, and summaries.

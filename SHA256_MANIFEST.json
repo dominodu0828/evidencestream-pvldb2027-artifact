@@ -116,8 +116,8 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9_revision_20261128.md",
-    "bytes": 44836,
-    "sha256": "a9b9552a7aeaf8fe7a7e50a09ee10de9f513cac46704dd8564286cdb472d1e34"
+    "bytes": 44838,
+    "sha256": "b7febb70637a1099c1fe6dadf70ebcda796e41a6a58c486eaad8770c423a9613"
   },
   {
     "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9_revision_20261128.pdf",
@@ -191,23 +191,23 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/README.md",
-    "bytes": 1445,
-    "sha256": "810add55f51ff8b7171735b22ff3233c84c5b2b889dcd03d4c6f86e1dfb73bf4"
+    "bytes": 1648,
+    "sha256": "682f76e07b16e774421cbc3e6c581db0f3e1535ab1ee8660f8a1d167af054b92"
   },
   {
     "path": "paper/delivery_v0.9_20261128/REFERENCE_UPDATE_AUDIT_20261129.json",
-    "bytes": 860,
-    "sha256": "e9cba60db3e2fdce8dff9de5a6e272cd6a2f844282610a93d1a07e701a80fe9f"
+    "bytes": 862,
+    "sha256": "72de06feb563d0be84e3a46560a6c64b8c1572e09ca437b057e00e518ad9a90a"
   },
   {
     "path": "paper/delivery_v0.9_20261128/references.bib",
-    "bytes": 4762,
-    "sha256": "ef8216966787964742d0a2a708740ecffec5d49431647220e4e75aeaa894ac75"
+    "bytes": 4764,
+    "sha256": "e4d807a5cc20407e18749623fe0bd0e83c84de80f23a19ddbaca5ebb20eb315e"
   },
   {
     "path": "paper/delivery_v0.9_20261128/revision_audit.json",
-    "bytes": 1193,
-    "sha256": "c9655a28716cc8d03b53e36794157e92668972b244e0206b771c1047838442c5"
+    "bytes": 1195,
+    "sha256": "4a17f4c9443be7d90bb531c75810644c9601cac9755a3b16b02aab5aa0e6ccca"
   },
   {
     "path": "paper/delivery_v0.9_20261128/textcase.sty",
@@ -216,8 +216,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 3096,
-    "sha256": "2feadcb9adecace9be8e1942cb000db50535475308c8e2bcaaffcd63c2eff091"
+    "bytes": 3514,
+    "sha256": "669d22ed416b73e3681ce7e3788728b96e084171172aa762bb532256cda6dc47"
   },
   {
     "path": "source/B2_ADAPTER_CONTRACT.md",
@@ -1218,5 +1218,15 @@
     "path": "source/tests/verify_v3_local_semantics.py",
     "bytes": 7260,
     "sha256": "e9b84073ec80f4386dc7c6eba04f6d24bd57a48fa00b84b71ee486545b8060b4"
+  },
+  {
+    "path": "paper/delivery_v0.9_20261128/EvidenceStream_PVLDB2027_v0.9.3_review_20261130.pdf",
+    "bytes": 3121190,
+    "sha256": "b95e2527ac3048e3daeff65fa7bc679fa1411d5f2c853b6b058f05eda6d12b7e"
+  },
+  {
+    "path": "paper/delivery_v0.9_20261128/REFERENCE_SOURCES_20261130.md",
+    "bytes": 3837,
+    "sha256": "482f57aed1a75f2b8a55056776d00ab6de458b43028923d1c831300d78de5397"
   }
 ]
