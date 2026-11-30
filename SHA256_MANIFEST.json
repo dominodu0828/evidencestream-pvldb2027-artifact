@@ -6,8 +6,8 @@
   },
   {
     "path": ".github/workflows/build-manuscript-pdf.yml",
-    "bytes": 1241,
-    "sha256": "ecb0c7e2dd1f222fec73a04579aa62d7b003cdfe4640e7b4e131e8bf23efaefe"
+    "bytes": 1164,
+    "sha256": "6ed5e477ba46b6fb658494fcd8341fc8aac7f8b54eb86fa4683fb74febc55dd7"
   },
   {
     "path": ".gitignore",
@@ -115,6 +115,11 @@
     "sha256": "9961175933810446283f12018fa09fb166b396249dd91e144a338984beec0f5a"
   },
   {
+    "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9.3_review_20261130.md",
+    "bytes": 43445,
+    "sha256": "4af921d2b4b397ad01af5f285c2bfa435c3475453a8529157dc6f6420fb6ba93"
+  },
+  {
     "path": "paper/delivery_v0.9_20261128/01_Manuscript_EN_v0.9_revision_20261128.md",
     "bytes": 44836,
     "sha256": "a9b9552a7aeaf8fe7a7e50a09ee10de9f513cac46704dd8564286cdb472d1e34"
@@ -140,6 +145,11 @@
     "sha256": "1c8b67b6d594fd9a1def69093a14da5591656b133b56332312b7a1823f446910"
   },
   {
+    "path": "paper/delivery_v0.9_20261128/EvidenceStream_PVLDB2027_v0.9.3_review_20261130.pdf",
+    "bytes": 3121190,
+    "sha256": "b95e2527ac3048e3daeff65fa7bc679fa1411d5f2c853b6b058f05eda6d12b7e"
+  },
+  {
     "path": "paper/delivery_v0.9_20261128/figure_source/build_evidencestream_figures.py",
     "bytes": 35553,
     "sha256": "c198508e252cce01886387a1277c17db5ef76d3c188c1efacfab95eac76f51fc"
@@ -160,9 +170,14 @@
     "sha256": "e791bcc709e1e0a6ebad6abb6d1dc236a86ccef7fc991ff7ed44748a333f2fa0"
   },
   {
+    "path": "paper/delivery_v0.9_20261128/HUMANIZER_EDIT_AUDIT_20261130.json",
+    "bytes": 1598,
+    "sha256": "743eeb9b1fdfdea0b4fb2d601586efbf5432e3d976be9aaa510267daba312d8e"
+  },
+  {
     "path": "paper/delivery_v0.9_20261128/main.tex",
-    "bytes": 44528,
-    "sha256": "c2fa8c7bdb056d513c0edf086332666f023f1726cb2594d17429c88ba196eb0f"
+    "bytes": 43432,
+    "sha256": "247e68550877911c5cf3e4498a595eb94359375c3adc77a86dd155f0c28dc534"
   },
   {
     "path": "paper/delivery_v0.9_20261128/pvldb.sty",
@@ -171,8 +186,13 @@
   },
   {
     "path": "paper/delivery_v0.9_20261128/README.md",
-    "bytes": 1314,
-    "sha256": "f6ffd60e2d5daf1c2eba152c5fb979623d9f69232c8b64ed0cbebd11276783ef"
+    "bytes": 1441,
+    "sha256": "cd000ba77fcea2d5aab348c1116ff44937f1328fa905935df963ee8fb139af93"
+  },
+  {
+    "path": "paper/delivery_v0.9_20261128/REFERENCE_SOURCES_20261130.md",
+    "bytes": 3837,
+    "sha256": "482f57aed1a75f2b8a55056776d00ab6de458b43028923d1c831300d78de5397"
   },
   {
     "path": "paper/delivery_v0.9_20261128/REFERENCE_UPDATE_AUDIT_20261129.json",
@@ -196,8 +216,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2992,
-    "sha256": "fdc6dc8a25009c03b8beb8e37bfb075986923c1b9d9c8ddcf52c6aaa17114e2f"
+    "bytes": 3502,
+    "sha256": "a7038400ce6b2f43b66cf9f2988631729a6c6c54cffdeda0c05a98ca0842d3c0"
   },
   {
     "path": "source/B2_ADAPTER_CONTRACT.md",
